@@ -1,0 +1,48 @@
+.camera-probe {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.camera-probe__preview {
+  position: relative;
+  width: min(100%, 34rem);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #17202b;
+}
+
+.camera-probe__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.camera-probe__hidden {
+  display: none;
+}
+
+.camera-probe__actions,
+.camera-probe__result-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.camera-probe__result {
+  display: none;
+  margin: 0;
+}
+
+.camera-probe__result--visible {
+  display: block;
+}
+
+.camera-probe__result-images canvas {
+  display: block;
+  width: min(100%, 16rem);
+  height: auto;
+  border-radius: 0.75rem;
+  background: #17202b;
+}
